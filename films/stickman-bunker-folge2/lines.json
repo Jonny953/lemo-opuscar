@@ -1,0 +1,331 @@
+[
+ {
+  "id": "a01",
+  "text": "Tag dreißig, mitten in der Nacht. Das Tor ist gebrochen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 30, mitten in der Nacht. Das Tor ist gebrochen."
+ },
+ {
+  "id": "a02",
+  "text": "Ihr schiebt den Tisch vor die Tür.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b01",
+  "text": "Die drücken die Tür ein!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "r01",
+  "text": "Sie folgen dem Licht. Und dem Piepen.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "r02",
+  "text": "Ich locke sie weg.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a03",
+  "text": "Rita nimmt die Alarmlampe und fährt los.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a04",
+  "text": "Mitten in den Tiefschnee.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a05",
+  "text": "Die Horde dreht um. Sie folgt dem roten Licht.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a06",
+  "text": "Dann ist das Licht verschwunden.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b06",
+  "text": "Und wenn sie nicht zurückkommt?",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a07",
+  "text": "Tag einunddreißig. Im Morgengrauen kommt Rita zurück.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 31. Im Morgengrauen kommt Rita zurück."
+ },
+ {
+  "id": "r03",
+  "text": "Die stecken unten im Schnee fest. Alle.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a08",
+  "text": "Das Tor ist kaputt. Die Alarmlampe ist weg.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b02",
+  "text": "Ohne Strom gibt es keinen Alarm.",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a09",
+  "text": "Und im Radio: Ein Schneesturm zieht auf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r04",
+  "text": "Auf der Bergstation steht ein Generator.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a10",
+  "text": "Tag vierunddreißig. Ihr geht los. Mitten im Sturm.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 34. Ihr geht los. Mitten im Sturm."
+ },
+ {
+  "id": "c02",
+  "text": "Der Wind ist eisig. Du siehst fast nichts.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a11",
+  "text": "Nach vier Stunden erreicht ihr die Bergstation.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Nach 4 Stunden erreicht ihr die Bergstation."
+ },
+ {
+  "id": "a12",
+  "text": "Drinnen: ein Generator. Und zehn Kanister mit Diesel.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Drinnen ein Generator. Und 10 Kanister mit Diesel."
+ },
+ {
+  "id": "c01",
+  "text": "Der Generator ist zu schwer zum Tragen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b03",
+  "text": "Aber da steht eine Pistenraupe! Die kann ich fahren!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%",
+  "asr": "Aber da steht eine Pistenraube! Die kann ich fahren!"
+ },
+ {
+  "id": "a13",
+  "text": "Aber ihr seid nicht allein.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a14",
+  "text": "Ben fährt einfach mitten durch.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a15",
+  "text": "Den ganzen Weg bis zur Hütte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a16",
+  "text": "Tag vierzig. Strom. Und Flutlicht an jeder Ecke.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 40. Strom. Und Flutlicht an jeder Ecke."
+ },
+ {
+  "id": "a17",
+  "text": "Tag dreiundvierzig. Ihr grabt einen Graben um die Palisade.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 43. Ihr grabt einen Graben um die Palisade."
+ },
+ {
+  "id": "a18",
+  "text": "Tag siebenundvierzig. Eine Mauer aus Steinen am Tor.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 47. Eine Mauer aus Steinen am Tor."
+ },
+ {
+  "id": "a19",
+  "text": "Tag fünfzig. Und Rita baut ein Gewächshaus aus alten Fenstern.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 50. Und Rita baut ein Gewächshaus aus alten Fenstern."
+ },
+ {
+  "id": "a20",
+  "text": "Im Keller: Wasser, Holz und Diesel für den Winter.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r07",
+  "text": "So halten wir bis zum Frühling durch.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a21",
+  "text": "Nachts ist euer Lager jetzt hell wie ein Stadion.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a22",
+  "text": "Tag zweiundfünfzig. Ben schneidet sich an der Hand.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 52. Ben schneidet sich an der Hand."
+ },
+ {
+  "id": "a23",
+  "text": "Die Wunde entzündet sich. Er bekommt Fieber.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r05",
+  "text": "Er braucht Antibiotika. Aus der Apotheke.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a24",
+  "text": "In der Nacht fahrt ihr mit der Pistenraupe ins Dorf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "In der Nacht fahrt ihr mit der Pistenraube ins Dorf."
+ },
+ {
+  "id": "r08",
+  "text": "Zehn Minuten. Nicht länger.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%",
+  "asr": "10 Minuten. Nicht länger."
+ },
+ {
+  "id": "a25",
+  "text": "Die Apotheke ist dunkel und still.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a26",
+  "text": "Du findest die Schachteln. Ganz hinten im Regal.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a27",
+  "text": "Dann kippt hinter dir ein Regal um.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a28",
+  "text": "Du rennst. Rita hat den Motor schon an.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a29",
+  "text": "Tag achtundfünfzig. Das Fieber sinkt.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 58. Das Fieber sinkt."
+ },
+ {
+  "id": "b04",
+  "text": "Ich habe doch gesagt, wir schaffen das!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a30",
+  "text": "Tag sechzig. Das Radio sagt: Die Rettung kommt pünktlich.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 60. Das Radio sagt, die Rettung kommt pünktlich."
+ },
+ {
+  "id": "a31",
+  "text": "Noch vierzig Tage.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Noch 40 Tage."
+ },
+ {
+  "id": "c03",
+  "text": "Und im Gewächshaus wächst der erste Salat.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a32",
+  "text": "Die Lichter brennen. Alle drei sind da.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a33",
+  "text": "Tag fünfundsechzig. Nachts hat Ben die Wache.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 65. Nachts hat Ben die Wache."
+ },
+ {
+  "id": "r06",
+  "text": "Sind sie zurück?",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "b05",
+  "text": "Nein. Das sind keine Toten.",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+0%"
+ },
+ {
+  "id": "a34",
+  "text": "Brennende Fackeln. Und ein Lastwagen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a35",
+  "text": "Das sind Menschen. Und sie wollen eure Vorräte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ }
+]
