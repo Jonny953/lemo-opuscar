@@ -1,0 +1,18 @@
+Die Luftmatratzen-Methode — credits for third-party material
+
+Voice
+  Narration: Microsoft Azure neural text-to-speech voice "de-DE-ConradNeural", via edge-tts (https://github.com/rany2/edge-tts).
+  Check Microsoft's terms yourself before using the voice commercially.
+
+Music (original score, written for this film; samples from):
+  VS Chamber Orchestra: Community Edition (Versilian Studios) — CC0 1.0 — flute, muted trumpet, staccato bassoon
+  Versilian Community Sample Library (Versilian Studios) — CC0 1.0 — vibraphone, glockenspiel, congas, hi-hat, suspended cymbal
+  Karoryfer Samples / sfzinstruments (Sneakybass) — CC0 1.0 — jazz pizzicato double bass
+  Brushes, foley and ambience: synthesised procedurally in code.
+
+Fonts (SIL Open Font License 1.1, texts in fonts/OFL-*.txt)
+  Oleo Script — Soytutype
+  Alfa Slab One — JM Solé
+  Jost — Owen Earl (indestructible type*)
+
+Pictures: drawn entirely in code (Canvas 2D). No stock images, no generated images.

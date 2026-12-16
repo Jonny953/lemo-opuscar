@@ -1,0 +1,89 @@
+[
+ {
+  "id": "l01",
+  "text": "Die Zombie-Apokalypse. Sie ist da.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ },
+ {
+  "id": "l02",
+  "text": "Keine Sorge. Es gibt eine Methode.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ },
+ {
+  "id": "l03",
+  "text": "Regel eins. Bleiben Sie in der Mitte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-14%",
+  "say": "Regel, eins. Bleiben Sie in der Mitte.",
+  "asr": "Regel 1. Bleiben Sie in der Mitte."
+ },
+ {
+  "id": "l04",
+  "text": "Ein Zombie reicht achtzig Zentimeter weit.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-12%",
+  "say": "Ein Zombie, reicht achtzig Zentimeter weit.",
+  "asr": "Ein Zombie reicht 80 cm weit."
+ },
+ {
+  "id": "l05",
+  "text": "Ihr Becken ist breiter.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ },
+ {
+  "id": "l06",
+  "text": "Regel zwei. Vorrat in Reichweite.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%",
+  "asr": "Regel 2. Vorrat in Reichweite."
+ },
+ {
+  "id": "l07",
+  "text": "Dosenpfirsiche. Für vierzig Tage.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-12%",
+  "asr": "Dosenfersiche. Für 40 Tage."
+ },
+ {
+  "id": "l08",
+  "text": "Regel drei. Nachts nicht abtreiben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%",
+  "asr": "Regel 3. Nachts nicht abtreiben."
+ },
+ {
+  "id": "l09",
+  "text": "Eine Hand bleibt immer im Wasser.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ },
+ {
+  "id": "l10",
+  "text": "Regel vier. Flicken immer dabei.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%",
+  "asr": "Regel 4. Flicken immer dabei."
+ },
+ {
+  "id": "l11",
+  "text": "Tag vierzig. Alles nach Plan.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%",
+  "asr": "Tag 40. Alles nach Plan."
+ },
+ {
+  "id": "l12",
+  "text": "Zombies können nicht schwimmen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ },
+ {
+  "id": "l13",
+  "text": "Noch nicht.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-6%"
+ }
+]

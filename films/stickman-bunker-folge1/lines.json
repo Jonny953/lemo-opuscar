@@ -1,0 +1,390 @@
+[
+ {
+  "id": "a01",
+  "text": "Du bist im Skiurlaub. Allein, auf einer Hütte in den Bergen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Du bist im Ski-Urlaub. Allein, auf einer Hütte in den Bergen."
+ },
+ {
+  "id": "a02",
+  "text": "Am ersten Morgen kommt eine Meldung im Radio.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a03",
+  "text": "Die Toten stehen auf. Überall unten im Dorf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a04",
+  "text": "Hilfe kommt in hundert Tagen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Hilfe kommt in 100 Tagen."
+ },
+ {
+  "id": "a05",
+  "text": "Du musst nur so lange überleben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a06",
+  "text": "Tag eins. Die Straße ins Tal ist verschüttet.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 1. Die Straße ins Tal ist verschüttet."
+ },
+ {
+  "id": "a07",
+  "text": "Dein Handy hat kein Netz.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a08",
+  "text": "In der Küche: drei Dosen und ein halbes Brot.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a09",
+  "text": "Das reicht für zwei Tage.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a10",
+  "text": "Du machst einen Plan.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a11",
+  "text": "Du brauchst Holz, Essen und einen Zaun.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c01",
+  "text": "Zuerst das Holz. Ohne Feuer erfrierst du in einer Nacht.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a12",
+  "text": "Tag zwei. Du holst Holz aus dem Wald.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 2. Du holst Holz aus dem Wald."
+ },
+ {
+  "id": "a13",
+  "text": "Zwischen den Bäumen steht jemand.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a14",
+  "text": "Ein Jäger. Aber er atmet nicht mehr.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c02",
+  "text": "Er hat dich gesehen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a15",
+  "text": "Du springst auf deine Ski und rast den Berg hinunter.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c03",
+  "text": "Unten bleibst du stehen. Im Tiefschnee sind sie langsam.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c04",
+  "text": "Das merkst du dir.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a16",
+  "text": "Tag fünf. Holz für einen Monat.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 5. Holz für einen Monat."
+ },
+ {
+  "id": "a17",
+  "text": "Und Bretter vor jedem Fenster.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a18",
+  "text": "Tag sechs. Die Dosen sind leer.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 6. Die Dosen sind leer."
+ },
+ {
+  "id": "a19",
+  "text": "In der Nacht fährst du mit dem Schlitten ins Dorf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a20",
+  "text": "Der Dorfladen. Die Regale sind noch voll.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a21",
+  "text": "Du nimmst Dosen, Batterien und eine Brechstange.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a22",
+  "text": "Dann hörst du etwas. Hinter dir.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a23",
+  "text": "Raus durch die Hintertür. Den ganzen Berg hinauf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c05",
+  "text": "Sie folgen dir. Aber den Berg hinauf sind sie noch langsamer.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a24",
+  "text": "Du schaffst es. Knapp.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a25",
+  "text": "Tag elf. Du baust einen Zaun.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 11. Du baust einen Zaun."
+ },
+ {
+  "id": "a26",
+  "text": "Mit einem Tor, das man verriegeln kann.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c06",
+  "text": "Abends schließt du das Tor ab. Und alles bleibt ruhig.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b01",
+  "text": "Hallo? Hört mich jemand? Ich hänge fest. In der Gondel!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a27",
+  "text": "Tag zwölf. Da draußen hat noch jemand überlebt.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 12. Da draußen hat noch jemand überlebt."
+ },
+ {
+  "id": "a28",
+  "text": "Du folgst der Seilbahn den Berg hinunter.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b02",
+  "text": "Endlich! Ich sitze hier seit einer Woche!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a29",
+  "text": "Du steigst auf den Mast und holst ihn raus.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a30",
+  "text": "Er heißt Ben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a31",
+  "text": "An der Talstation wartet noch jemand.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r01",
+  "text": "Ich bin Rita. Die Hütte gehört meinem Vater.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "r04",
+  "text": "Ich kenne hier oben jeden Weg.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a32",
+  "text": "Ihr seid jetzt zu dritt.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a33",
+  "text": "Und zusammen baut ihr schneller.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a34",
+  "text": "Tag achtzehn. Eine Palisade aus Baumstämmen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 18. Eine Palisade aus Baumstämmen."
+ },
+ {
+  "id": "a35",
+  "text": "Davor ein Wall aus Schnee.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a36",
+  "text": "Tag zwanzig. Ein Ausguck auf dem Dach.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 20. Ein Ausguck auf dem Dach."
+ },
+ {
+  "id": "a37",
+  "text": "Tag dreiundzwanzig. Eine Tonne für Schmelzwasser.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 23. Eine Tonne für Schmelzwasser."
+ },
+ {
+  "id": "a38",
+  "text": "Tag sechsundzwanzig. Ben baut eine Räucherhütte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 26. Ben baut eine Räucherhütte."
+ },
+ {
+  "id": "a39",
+  "text": "Tag achtundzwanzig. Eine Alarmlampe an einer Autobatterie.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 28. Eine Alarmlampe an einer Autobatterie."
+ },
+ {
+  "id": "a40",
+  "text": "Die Vorräte reichen jetzt für zwei Monate.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "c07",
+  "text": "Holz, Wasser, Dosen. Und drei Betten unter dem Dach.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b03",
+  "text": "Wir schaffen die hundert Tage!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%",
+  "asr": "Wir schaffen die 100 Tage!"
+ },
+ {
+  "id": "a41",
+  "text": "Tag neunundzwanzig. Spuren im Schnee. Rund um die Palisade.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 29. Spuren im Schnee. Rund um die Palisade."
+ },
+ {
+  "id": "c08",
+  "text": "Keine Tierspuren. Schleifspuren.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "b04",
+  "text": "Die waren direkt am Zaun!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+0%"
+ },
+ {
+  "id": "r02",
+  "text": "Heute Nacht halten wir Wache.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a42",
+  "text": "Tag dreißig. Nachts hast du die erste Wache.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 30. Nachts hast du die erste Wache."
+ },
+ {
+  "id": "a43",
+  "text": "Alles ist still.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r03",
+  "text": "Was ist das?",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a44",
+  "text": "Du greifst zum Fernglas.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-2%"
+ },
+ {
+  "id": "a45",
+  "text": "Unten auf der Straße. Es sind Hunderte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a46",
+  "text": "Sie kommen direkt auf die Hütte zu.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ }
+]

@@ -1,0 +1,5 @@
+Stickman Bunker Build — style demo
+Pictures: drawn in code (engine/kit.js, scenes.js).
+Voice: Microsoft Edge neural TTS (de-DE-ConradNeural narrator, de-DE-KillianNeural character line) via edge-tts.
+Sound effects: synthesised in mix.py (no samples).
+Font: Montserrat by The Montserrat Project Authors, SIL Open Font License 1.1 (fonts/OFL-montserrat.txt).

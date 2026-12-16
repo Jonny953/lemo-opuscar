@@ -1,0 +1,47 @@
+[
+ {
+  "id": "l1",
+  "text": "Du machst Urlaub auf einer Skihütte in den Bergen.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Du machst Urlaub auf einer Schiehütte in den Bergen."
+ },
+ {
+  "id": "l2",
+  "text": "Leute, wir haben ein Problem!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+4%"
+ },
+ {
+  "id": "l3",
+  "text": "Die Toten stehen auf.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l4",
+  "text": "Tag drei. Du baust einen Zaun aus Holz.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-12%",
+  "say": "Tag drei. Du baust einen Zaun. Aus Holz.",
+  "asr": "Tag 3. Du baust einen Zaun aus Holz."
+ },
+ {
+  "id": "l5",
+  "text": "Nacht. Alles ist still.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l6",
+  "text": "Du nimmst das Fernglas.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l7",
+  "text": "Sie kommen. Es sind Hunderte.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ }
+]
