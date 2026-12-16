@@ -1,0 +1,217 @@
+[
+ {
+  "id": "a01",
+  "t": 0.4,
+  "radio": false
+ },
+ {
+  "id": "a02",
+  "t": 6.998,
+  "radio": false
+ },
+ {
+  "id": "l01",
+  "t": 11.998,
+  "radio": false
+ },
+ {
+  "id": "a03",
+  "t": 16.998,
+  "radio": false
+ },
+ {
+  "id": "l02",
+  "t": 22.073,
+  "radio": false
+ },
+ {
+  "id": "a04",
+  "t": 27.073,
+  "radio": false
+ },
+ {
+  "id": "a05",
+  "t": 32.073,
+  "radio": false
+ },
+ {
+  "id": "b01",
+  "t": 37.406,
+  "radio": false
+ },
+ {
+  "id": "a06",
+  "t": 42.406,
+  "radio": false
+ },
+ {
+  "id": "r01",
+  "t": 47.406,
+  "radio": false
+ },
+ {
+  "id": "r02",
+  "t": 52.406,
+  "radio": false
+ },
+ {
+  "id": "a07",
+  "t": 57.406,
+  "radio": false
+ },
+ {
+  "id": "a08",
+  "t": 61.047,
+  "radio": false
+ },
+ {
+  "id": "a09",
+  "t": 63.955,
+  "radio": false
+ },
+ {
+  "id": "a10",
+  "t": 70.415,
+  "radio": false
+ },
+ {
+  "id": "a11",
+  "t": 75.415,
+  "radio": false
+ },
+ {
+  "id": "a12",
+  "t": 80.415,
+  "radio": false
+ },
+ {
+  "id": "a13",
+  "t": 86.304,
+  "radio": false
+ },
+ {
+  "id": "a14",
+  "t": 90.492,
+  "radio": false
+ },
+ {
+  "id": "f01",
+  "t": 92.968,
+  "radio": false
+ },
+ {
+  "id": "b02",
+  "t": 97.968,
+  "radio": false
+ },
+ {
+  "id": "a15",
+  "t": 102.968,
+  "radio": false
+ },
+ {
+  "id": "f02",
+  "t": 108.373,
+  "radio": false
+ },
+ {
+  "id": "a16",
+  "t": 113.373,
+  "radio": false
+ },
+ {
+  "id": "a17",
+  "t": 119.685,
+  "radio": false
+ },
+ {
+  "id": "r03",
+  "t": 124.685,
+  "radio": false
+ },
+ {
+  "id": "a18",
+  "t": 129.685,
+  "radio": false
+ },
+ {
+  "id": "a19",
+  "t": 134.685,
+  "radio": false
+ },
+ {
+  "id": "a20",
+  "t": 139.685,
+  "radio": false
+ },
+ {
+  "id": "r04",
+  "t": 147.885,
+  "radio": false
+ },
+ {
+  "id": "a21",
+  "t": 152.885,
+  "radio": false
+ },
+ {
+  "id": "a22",
+  "t": 157.885,
+  "radio": false
+ },
+ {
+  "id": "a23",
+  "t": 162.885,
+  "radio": false
+ },
+ {
+  "id": "a24",
+  "t": 170.685,
+  "radio": false
+ },
+ {
+  "id": "a25",
+  "t": 175.685,
+  "radio": false
+ },
+ {
+  "id": "l03",
+  "t": 180.685,
+  "radio": false
+ },
+ {
+  "id": "a26",
+  "t": 185.685,
+  "radio": false
+ },
+ {
+  "id": "a27",
+  "t": 192.138,
+  "radio": false
+ },
+ {
+  "id": "b03",
+  "t": 198.085,
+  "radio": false
+ },
+ {
+  "id": "a28",
+  "t": 203.085,
+  "radio": false
+ },
+ {
+  "id": "r05",
+  "t": 208.085,
+  "radio": false
+ },
+ {
+  "id": "b04",
+  "t": 213.085,
+  "radio": false
+ },
+ {
+  "id": "a29",
+  "t": 218.085,
+  "radio": false
+ }
+]

@@ -1,0 +1,270 @@
+[
+ {
+  "id": "a01",
+  "text": "Tag fünfundsechzig, mitten in der Nacht. Der Lastwagen kracht gegen das Tor.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 65, mitten in der Nacht. Der Lastwagen kracht gegen das Tor."
+ },
+ {
+  "id": "a02",
+  "text": "Aber die Steinmauer hält. Der Wagen rutscht in den Graben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l01",
+  "text": "Gebt uns eure Vorräte!",
+  "voice": "de-AT-JonasNeural",
+  "rate": "+0%"
+ },
+ {
+  "id": "a03",
+  "text": "Ihr bleibt hinter dem Tor. Das Flutlicht blendet sie.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l02",
+  "text": "Wir kommen wieder!",
+  "voice": "de-AT-JonasNeural",
+  "rate": "+0%"
+ },
+ {
+  "id": "a04",
+  "text": "Dann ziehen sie ab. Zu Fuß.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a05",
+  "text": "Tag sechsundsechzig. Der Lastwagen steckt noch im Graben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 66. Der Lastwagen steckt noch im Graben."
+ },
+ {
+  "id": "b01",
+  "text": "Der Tank ist noch halb voll!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a06",
+  "text": "Und eine Karte. Ihr Lager ist unten am Staudamm.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r01",
+  "text": "Da unten sind Familien. Die haben Hunger.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "r02",
+  "text": "So wie wir am Anfang.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a07",
+  "text": "Tag zweiundsiebzig. Ein Turm aus Stein.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 72. Ein Turm aus Stein."
+ },
+ {
+  "id": "a08",
+  "text": "Von oben siehst du sehr weit.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a09",
+  "text": "Tag sechsundsiebzig. Ein Windrad. Strom auch ohne Diesel.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 76. Ein Windrad. Strom auch ohne Diesel."
+ },
+ {
+  "id": "a10",
+  "text": "Tag achtzig. Ein Landeplatz für die Rettung.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 80. Ein Landeplatz für die Rettung."
+ },
+ {
+  "id": "a11",
+  "text": "Mit einem großen Kreuz aus rotem Stoff.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a12",
+  "text": "Das Radio bestätigt: Rettung an Tag hundert. Bei Sonnenaufgang.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Das Radio bestätigt, Rettung an Tag 100. Bei Sonnenaufgang."
+ },
+ {
+  "id": "a13",
+  "text": "Tag fünfundachtzig. Vor dem Graben steht jemand.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 85. Vor dem Graben steht jemand."
+ },
+ {
+  "id": "a14",
+  "text": "Mit einer weißen Fahne.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "f01",
+  "text": "Bitte. Wir haben seit Tagen nichts gegessen.",
+  "voice": "de-DE-AmalaNeural",
+  "rate": "-2%"
+ },
+ {
+  "id": "b02",
+  "text": "Wir haben genug. Für alle.",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a15",
+  "text": "Du teilst. Dosen, Mehl und Samen aus dem Gewächshaus.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "f02",
+  "text": "Danke. Das vergessen wir euch nicht.",
+  "voice": "de-DE-AmalaNeural",
+  "rate": "-2%"
+ },
+ {
+  "id": "a16",
+  "text": "Tag zweiundneunzig. Die Sonne kommt. Der Schnee schmilzt.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 92. Die Sonne kommt. Der Schnee schmilzt."
+ },
+ {
+  "id": "a17",
+  "text": "Und aus dem Schnee kommen die Toten wieder heraus.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r03",
+  "text": "Die aus dem Tiefschnee. Alle.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a18",
+  "text": "Noch acht Tage. Ihr bereitet alles vor.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a19",
+  "text": "Tag neunundneunzig. Die letzte Nacht.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 99. Die letzte Nacht."
+ },
+ {
+  "id": "a20",
+  "text": "Alles ist still.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r04",
+  "text": "Sie kommen!",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "a21",
+  "text": "Du greifst zum Fernglas.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-2%"
+ },
+ {
+  "id": "a22",
+  "text": "Es sind so viele wie noch nie.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a23",
+  "text": "Sie kommen über den Graben.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a24",
+  "text": "Ihr klettert auf den Turm. Und haltet durch.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a25",
+  "text": "Dann: Scheinwerfer auf der Straße.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "l03",
+  "text": "Wir halten die Brücke!",
+  "voice": "de-AT-JonasNeural",
+  "rate": "+0%"
+ },
+ {
+  "id": "a26",
+  "text": "Die Fremden vom Staudamm. Sie kämpfen mit euch. Die ganze Nacht.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "a27",
+  "text": "Tag hundert. Sonnenaufgang. Ein Helikopter!",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%",
+  "asr": "Tag 100. Sonnenaufgang. Ein Helikopter!"
+ },
+ {
+  "id": "b03",
+  "text": "Hier sind wir! Hier!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a28",
+  "text": "Er landet genau auf eurem Kreuz.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ },
+ {
+  "id": "r05",
+  "text": "Wir haben es geschafft.",
+  "voice": "de-DE-KatjaNeural",
+  "rate": "+2%"
+ },
+ {
+  "id": "b04",
+  "text": "Wir sind gerettet!",
+  "voice": "de-DE-KillianNeural",
+  "rate": "+6%"
+ },
+ {
+  "id": "a29",
+  "text": "Ihr habt überlebt. Jeden einzelnen Tag.",
+  "voice": "de-DE-ConradNeural",
+  "rate": "-4%"
+ }
+]

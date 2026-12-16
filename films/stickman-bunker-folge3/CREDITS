@@ -1,0 +1,5 @@
+Stickman Bunker Build — Folge 3 „100 Tage auf der Skihütte“
+Pictures: drawn in code (engine/kit.js, scenes.js).
+Voice: Microsoft Edge neural TTS (de-DE-ConradNeural narrator, de-DE-KatjaNeural Rita, de-DE-KillianNeural Ben, de-AT-JonasNeural Anführer, de-DE-AmalaNeural Fremde) via edge-tts.
+Sound effects: synthesised in mix.py (no samples).
+Font: Montserrat by The Montserrat Project Authors, SIL Open Font License 1.1 (fonts/OFL-montserrat.txt).
